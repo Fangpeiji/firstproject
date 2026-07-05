@@ -5,6 +5,7 @@
 html,body{overflow-x:hidden}
 @media(max-width:850px){
   body.menu-open{overflow:hidden}
+  .hero-bg{background-image:url("assets/aroma-hero-mobile.jpg");background-position:20% center}
   .site-header{height:calc(70px + env(safe-area-inset-top));padding:env(safe-area-inset-top) max(20px,env(safe-area-inset-right)) 0 max(20px,env(safe-area-inset-left))}
   .menu-btn{width:44px;height:44px;padding:10px;margin-right:-10px;position:relative;z-index:1}
   .menu-btn span{transition:transform .25s,opacity .2s}
